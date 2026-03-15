@@ -1,0 +1,14 @@
+services:
+  crypto-pilot:
+    build: .
+    container_name: crypto-pilot
+    restart: unless-stopped
+    env_file: .env
+    environment:
+      - TZ=Europe/Madrid
+    volumes:
+      - ./config.yaml:/home/crypto/config.yaml:ro
+      - crypto-pilot-data:/home/crypto/.config/crypto-pilot
+
+volumes:
+  crypto-pilot-data:

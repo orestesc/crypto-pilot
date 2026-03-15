@@ -1,0 +1,30 @@
+symbols:
+  - BTCUSDT
+  - ETHUSDT
+  - SOLUSDT
+
+binance:
+  base_url: "https://api.binance.com"
+
+ai:
+  provider: "anthropic"  # or "openai"
+  api_key: "${ANTHROPIC_API_KEY}"
+  model: "claude-haiku-4-5-20251001"
+  language: "en"
+
+goals:
+  - symbol: ETH
+    target_qty: 0.26
+    portion_size: 0.02
+
+  - symbol: BTC
+    target_qty: 0.004
+    portion_size: 0.0005
+
+  - symbol: SOL
+    target_qty: 5.5
+    portion_size: 0.4
+
+telegram:
+  bot_token: "${TELEGRAM_BOT_TOKEN}"
+  chat_id: "${TELEGRAM_CHAT_ID}"

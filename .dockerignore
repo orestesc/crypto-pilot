@@ -1,0 +1,8 @@
+.git
+crypto-pilot
+*.db
+.env
+config.yaml
+.claude
+.idea
+.vscode

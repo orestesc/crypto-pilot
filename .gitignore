@@ -1,0 +1,5 @@
+config.yaml
+/crypto-pilot
+*.db
+.env
+.claude
